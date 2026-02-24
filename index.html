@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maharaj Ji Khare Wala | Shuddh Swad, Maharaj Wala Andaaz</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/scrollreveal"></script>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Maharaj Ji</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#products">Our Farsan</a></li>
+            <li><a href="#custom-order">Order Now</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="tel:+919403907306" class="nav-cta"><i class="fas fa-phone"></i> Call Now</a>
+    </nav>
+
+    <div class="running-strip">
+        <div class="strip-content">
+            <span>🎉 ORDER NOW - Fresh Farsan Daily! 🎉 ORDER NOW - Fresh Farsan Daily! 🎉 ORDER NOW - Fresh Farsan Daily! 🎉</span>
+        </div>
+    </div>
+
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="reveal">Maharaj Ji Khare Wala</h1>
+            <p class="reveal">"Authentic Taste of Gondia's Finest Farsan"</p>
+            <p class="reveal tagline-hero">"Shuddh Swad, Maharaj Wala Andaaz"</p>
+            <div class="hero-btns reveal">
+                <a href="#products" class="btn btn-gold">View Our Farsan</a>
+                <a href="https://wa.me/919403907306" class="btn btn-outline">Order on WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="products">
+        <h2 class="section-title reveal">Our Special Farsan</h2>
+        <div class="product-grid" id="product-container">
+            </div>
+    </section>
+
+    <section id="custom-order" class="order-section">
+        <div class="glass-container reveal">
+            <h2>Place a Custom Order</h2>
+            <form id="orderForm">
+                <input type="text" id="custName" placeholder="Your Name" required>
+                <input type="tel" id="custPhone" placeholder="Mobile Number" required>
+                <select id="prodSelect">
+                    <option value="Khara Mixture/Sev Mixture">Khara Mixture/Sev Mixture</option>
+                    <option value="Khara Sev">Khara Sev</option>
+                    <option value="Khara Kaddi / Spicy Sticks">Khara Kaddi / Spicy Sticks</option>
+                    <option value="Khara Boondi">Khara Boondi</option>
+                    <option value="Savanur Khaara">Savanur Khaara</option>
+                    <option value="Mangalori Mix">Mangalori Mix</option>
+                    <option value="Andhra Khara (Karapu Boondi/Murukku)">Andhra Khara (Karapu Boondi/Murukku)</option>
+                </select>
+                <input type="text" id="custQty" placeholder="Quantity (e.g. 500g, 1kg)" required>
+                <textarea id="custMsg" placeholder="Special Instructions..."></textarea>
+                <button type="submit" class="btn btn-gold">Submit Order via WhatsApp</button>
+            </form>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="contact-grid">
+            <div class="contact-info reveal">
+                <h3>Visit Our Store</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Jaistam Chowk, Gondia, Maharashtra</p>
+                <p><i class="fas fa-phone"></i> +91 9403907306</p>
+                <p><i class="fas fa-clock"></i> Open Daily: 1:00 PM - 11:00 PM</p>
+                <a href="tel:+919403907306" class="btn btn-gold">Click to Call</a>
+            </div>
+            <div class="map-placeholder reveal">
+                <div class="map-header">
+                    <h2>📍 Maharaj Ji Khare Wala: 21.455134°N, 80.195711°E</h2>
+                </div>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3733.898!2d80.1947!3d21.4551!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bd56c3c3c3c3c3d!2sMaharaj%20Ji%20Khare%20Wala!5e0!3m2!1sen!2sin!4v1708766400000" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-divider"></div>
+        <h3>Maharaj Ji Khare Wala</h3>
+        <p>Jaistam Chowk, Gondia | +91 9403907306</p>
+        <p class="tagline">"Shuddh Swad, Maharaj Wala Andaaz"</p>
+        <p class="powered">Powered by Maharaj Ji Khare Wala</p>
+    </footer>
+
+    <a href="https://wa.me/919403907306" class="wa-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
